@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "Debug Executable",
+            "program": "${workspaceFolder}/build/hello_world_qml-app",
+            "args": []
+        }
+    ]
+}
