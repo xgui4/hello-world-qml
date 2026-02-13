@@ -19,6 +19,8 @@ qt_add_qml_module(hello_world_qml-app
     VERSION 0.0.1
     QML_FILES
         src/Main.qml
+        src/modules/StartScreen.qml
+        src/modules/AboutPopup.qml
 )
 
 set_target_properties(hello_world_qml-app PROPERTIES
